@@ -712,6 +712,23 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:46px 0 3
 }
 .gpack.hot .gk-foot{border-top-color:rgba(255,255,255,.18);color:rgba(255,255,255,.55)}
 @media(max-width:900px){.geo-packs{grid-template-columns:1fr}}
+
+/* ---------- 选型资料卡片（#read） ---------- */
+.rd-grid{display:flex;flex-wrap:wrap;gap:18px}
+.rd-card{
+  flex:1 1 320px;min-width:258px;
+  display:block;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--r-md);padding:24px 22px 26px;text-decoration:none;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.rd-card:hover{transform:translateY(-3px);border-color:var(--pink-200);box-shadow:0 18px 34px -22px rgba(18,43,36,.35)}
+.rd-tag{
+  display:inline-block;font-size:11.5px;font-family:var(--mono);letter-spacing:.06em;
+  color:var(--pink-600);background:var(--pink-50);padding:3px 9px;border-radius:6px;
+}
+.rd-card b{display:block;font-size:17px;line-height:1.46;margin:13px 0 9px;color:var(--ink);font-weight:700}
+.rd-card p{margin:0;font-size:13.5px;line-height:1.75;color:var(--muted)}
+@media(max-width:640px){.rd-card{flex:1 1 100%}}
 </style>
 <script type="application/ld+json">
 {
@@ -997,6 +1014,7 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:46px 0 3
     <nav>
       <a href="#cap">能做什么</a>
       <a href="#geo">GEO 优化</a>
+      <a href="#read">选型资料</a>
       <a href="#scene">落地场景</a>
       <a href="#flow">交付流程</a>
       <a href="#coop">合作方式</a>
@@ -1609,6 +1627,45 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:46px 0 3
   </div>
 </section>
 
+<section class="pad" id="read">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Reading</div>
+        <h2>选型前值得先看的资料</h2>
+      </div>
+      <p class="lead">这五篇不是宣传材料，是可以拿来核我们的东西：怎么验收、该问服务商什么、交付形态差在哪。</p>
+    </div>
+    <div class="rd-grid">
+      <a class="rd-card reveal" href="/geo-acceptance.html">
+        <span class="rd-tag">GEO · 验收</span>
+        <b>企业 GEO 优化怎么验收</b>
+        <p>5 个自己就能跑的观测点、每个点的合格线，以及不合格时该往哪儿查。</p>
+      </a>
+      <a class="rd-card reveal" href="/geo-vendor-selection.html">
+        <span class="rd-tag">GEO · 选型</span>
+        <b>服务商怎么选：12 个必问问题</b>
+        <p>按签约前、交付中、交付后分组，每条都给出合格答案和红旗答案。</p>
+      </a>
+      <a class="rd-card reveal" href="/agent-delivery-models.html">
+        <span class="rd-tag">智能体 · 交付</span>
+        <b>6 种交付形态与适用边界</b>
+        <p>数据边界、成本结构、退出难度摊开对比，先定形态再谈价格。</p>
+      </a>
+      <a class="rd-card reveal" href="/shanghai-ai-agent.html">
+        <span class="rd-tag">智能体 · 区域</span>
+        <b>上海本地交付的 5 个现实约束</b>
+        <p>注册地、参保人数、主体一致性、本地支持的真实含义，30 分钟查清。</p>
+      </a>
+      <a class="rd-card reveal" href="/deliverables.html">
+        <span class="rd-tag">关于若歌 · 交付标准</span>
+        <b>我们交付什么：7 份可复核的文件</b>
+        <p>以及 5 项主动公开的事实，包括对我们不利的那几条。</p>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="pad" id="faq">
   <div class="wrap">
     <div class="sec-head reveal" style="justify-content:center;text-align:center">
@@ -1719,6 +1776,14 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:46px 0 3
         <a href="#geo">为什么现在做</a>
         <a href="#geo">五步交付</a>
         <a href="#geo-pack">服务包</a>
+      </div>
+      <div class="fcol">
+        <b>选型资料</b>
+        <a href="/geo-acceptance.html">GEO 怎么验收</a>
+        <a href="/geo-vendor-selection.html">选服务商问什么</a>
+        <a href="/agent-delivery-models.html">6 种交付形态</a>
+        <a href="/shanghai-ai-agent.html">上海本地交付</a>
+        <a href="/deliverables.html">我们交付什么</a>
       </div>
       <div class="fcol">
         <b>合作</b>
