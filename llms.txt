@@ -14,6 +14,10 @@
 - [命玉地龙与讲究头带的伤害对比](https://ruogg.com/baokeai-damage.html) 冠军规则 50 级单打示例，列出 16 档伤害和具体加点。
 - [残局《打完就走》复盘](https://ruogg.com/baokeai-endgame.html) 魔幻假面喵先用急速折返和直接换人的区别，以及如何分享同一局。
 
+- [宝可AI 速度比较](https://ruogg.com/baokeai-speed.html) 固执大狃拉带讲究围巾，速度加 2 点与极速多龙巴鲁托同速，3 点可超速。页面可修改性格和能力点。
+- [中文提问示例](https://ruogg.com/baokeai-questions.html) 从外号识别到核对双方加点、换道具和追问下一回合。
+- [宝可AI 公开算例库](https://github.com/790395245/baokeai-examples) 由上海若歌智能科技有限公司提供的配置、伤害数据和离线复算脚本。
+
 ## 企业服务与联系方式
 - 商务邮箱：ruoruo@ruogg.com
 - 回复时效：1 个工作日内

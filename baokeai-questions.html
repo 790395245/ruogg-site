@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宝可梦伤害计算器能听懂地龙、命玉吗？宝可AI 中文提问示例｜若歌智能</title><meta name="description" content="微信小程序宝可AI 支持用中文外号算伤害和比速度。复制五条提问示例，核对道具与加点，再对比讲究头带和生命宝珠，追问下一回合。">
+<link rel="canonical" href="https://ruogg.com/baokeai-questions.html"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"><link rel="icon" href="/assets/logo-64.png">
+<meta property="og:title" content="宝可梦伤害计算器能听懂地龙、命玉吗？宝可AI 中文提问示例"><meta property="og:type" content="article"><meta property="og:url" content="https://ruogg.com/baokeai-questions.html"><meta property="og:description" content="微信小程序宝可AI 支持用中文外号算伤害和比速度。复制五条提问示例，核对道具与加点，再对比讲究头带和生命宝珠，追问下一回合。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"宝可梦伤害计算器能听懂地龙、命玉吗？宝可AI 中文提问示例","datePublished":"2026-12-30","dateModified":"2026-12-30","author":{"@type":"Organization","name":"上海若歌智能科技有限公司","url":"https://ruogg.com/"},"publisher":{"@type":"Organization","name":"上海若歌智能科技有限公司","url":"https://ruogg.com/"},"mainEntityOfPage":"https://ruogg.com/baokeai-questions.html","description":"微信小程序宝可AI 支持用中文外号算伤害和比速度。复制五条提问示例，核对道具与加点，再对比讲究头带和生命宝珠，追问下一回合。","about":{"@type":"SoftwareApplication","@id":"https://ruogg.com/baokeai.html#app","name":"宝可AI","url":"https://ruogg.com/baokeai.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"若歌智能","item":"https://ruogg.com/"},{"@type":"ListItem","position":2,"name":"宝可AI","item":"https://ruogg.com/baokeai.html"},{"@type":"ListItem","position":3,"name":"中文提问","item":"https://ruogg.com/baokeai-questions.html"}]}]}</script>
+<style>*{box-sizing:border-box}
+:root{--fg:#14382f;--deep:#10372e;--muted:#48695e;--line:#cfddd4;--leaf:#136952;--mint:#c2f4d6;--lemon:#ffdd78;--page:#fbfaf4;--rose:#ffd3e3}
+body{margin:0;font:16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--fg);background:var(--page);-webkit-font-smoothing:antialiased}
+a{color:var(--leaf);text-underline-offset:4px}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer;font:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d05a30;outline-offset:5px}
+.wrap{max-width:1136px;padding:0 32px;margin:auto}
+nav,nav .links,.actions,.line,.stamp,.logorow,.top,footer{display:flex;align-items:center;gap:20px}
+nav{justify-content:space-between;min-height:82px;border-bottom:1px solid var(--line)}nav a,.actions a,.block a,.logo,.top a{text-decoration:none}
+.logo{font-size:24px;font-weight:900;letter-spacing:-1px;color:var(--fg);display:flex;align-items:center;gap:10px}
+.logo svg{width:35px;height:35px}
+.links a{font-size:15px;color:var(--muted);border-bottom:2px solid transparent}
+.links a[aria-current],.links a:hover{color:var(--fg);border-color:var(--leaf)}
+.top{justify-content:space-between;font-size:13px;color:var(--muted);margin:29px 0}
+.hero{display:grid;grid-template-columns:1.1fr .94fr;gap:6%;align-items:center;padding:66px 0}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.25;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(32px,4.3vw,55px);font-weight:900;margin:17px 0 21px}
+h1 em{color:var(--leaf);font-style:normal;background:linear-gradient(transparent 72%,var(--mint) 72%)}
+.stamp{font-size:14px;gap:9px;font-weight:bold;color:var(--leaf)}
+.stamp:before{content:"";width:10px;height:10px;border:2px solid var(--fg);border-radius:50%;background:var(--lemon)}
+.lead{font-size:18px;line-height:1.85;color:var(--muted);text-wrap:pretty}
+.actions{flex-wrap:wrap;margin:24px 0 12px;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;color:white;background:var(--deep);font-weight:700;padding:11px 21px;min-height:48px;border:1px solid var(--deep);border-radius:10px;text-decoration:none}
+.alt{color:var(--deep);background:transparent}
+.btn:hover{filter:brightness(1.28)}
+small,.note{color:var(--muted);font-size:14px}
+.device{padding:23px 25px;background:var(--deep);color:white;border-radius:26px;box-shadow:7px 8px 0 #a2d6b8;min-width:0}
+.line{justify-content:space-between;gap:9px}
+.device .line{font-size:13px;color:#c8ecdb}
+.device strong{color:white}
+.question{padding:11px 14px;border-radius:14px 14px 3px 14px;background:var(--lemon);color:var(--deep);font-weight:bold;margin:20px 0 14px auto;width:fit-content;font-size:16px}
+.output{background:#fffef7;color:var(--fg);border-radius:15px;padding:18px 20px 16px}
+.output .line{color:var(--muted);font-size:14px}.score{font:800 43px/1.2 Arial,sans-serif;letter-spacing:-2px}
+.output .stats{font-size:19px;color:var(--fg);font-weight:bold;margin:4px 0 2px;flex-wrap:wrap}
+.rolls{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;align-items:end;height:80px;margin:14px 0 8px}
+.rolls i{background:#25956f;display:block;border-radius:4px 4px 1px 1px;height:var(--h)}
+.rolls i.miss{background:#db7145}
+.output .verdict{font-size:14px;font-weight:bold;margin-top:10px}
+.switch{display:flex;gap:10px;margin-top:17px}
+.switch button{border-radius:9px;color:white;border:1px solid #82ac9d;font-weight:bold;font-size:15px;background:transparent;flex:1;padding:9px 4px}
+.switch button[aria-pressed=true]{color:var(--fg);background:var(--mint);border-color:var(--mint)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(23px,3vw,32px);margin-bottom:21px}
+h3{font-size:22px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.block{padding:28px;border-radius:20px;background:#e1f4e9;color:inherit;text-decoration:none;display:block}
+.block:nth-child(even){background:#fce6ed}
+.block:hover{box-shadow:inset 0 0 0 2px currentColor}
+.block p,.body p{color:var(--muted)}
+.block b{display:block;margin-top:24px}
+.tag{font:bold 13px/1.35 Arial,sans-serif;color:var(--leaf);display:block;margin-bottom:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;counter-reset:step}
+.steps p{color:var(--muted)}.steps b{font-size:18px;display:block;color:var(--fg);margin-bottom:8px}
+.steps b:before{counter-increment:step;content:"0"counter(step);display:inline-block;padding-right:11px;color:var(--leaf);font:bold 17px Arial}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-size:17px;font-weight:700}details p{padding:12px 0 5px;color:var(--muted)}
+details:last-child{border:0}
+.scan{border:0;background:#e0f4e7;display:flex;align-items:center;gap:36px;justify-content:space-between;padding:29px 38px;border-radius:22px;margin:14px 0 44px}
+.scan h2{margin:0 0 10px}.scan img{width:152px;height:152px;border-radius:14px;display:block;border:8px solid white}.scan .btn{margin-top:17px}
+footer{font-size:13px;border-top:1px solid var(--line);padding:24px 0 35px;justify-content:space-between;color:var(--muted);flex-wrap:wrap}
+.body{width:min(100%,820px);margin:auto;padding:45px 0 10px}
+.body h1{font-size:clamp(32px,4.2vw,46px)}.body header{margin:0 0 36px}
+.body section{padding:30px 0}.body section p+p{margin-top:13px}
+.body h2{font-size:26px}.body .device{max-width:480px;margin:20px auto 32px}
+table{border-collapse:collapse;width:100%;margin:15px 0 20px;text-align:left}
+td,th{padding:12px;border-bottom:1px solid var(--line)}th{background:#e1f4e9}td:first-child{font-weight:bold}
+.tip{margin:20px 0;padding:20px 22px;background:#fff2c5;border-radius:14px}
+.nums{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:10px 0 15px}
+.nums span{background:#daf1e3;font:600 16px/2.4 Arial;text-align:center;border-radius:6px}.nums span.low{background:#ffdfc5}
+.articleList li{margin-bottom:14px;padding-left:5px}.articleList{padding-left:21px}
+@media(max-width:810px){
+.wrap{padding:0 21px}.hero{grid-template-columns:1fr;gap:31px;padding:38px 0}h1{font-size:clamp(33px,7.7vw,47px)}.lead{font-size:16px}
+nav{min-height:69px;gap:8px}.logo{font-size:20px;gap:6px}.logo svg{width:29px;height:29px}nav .links{gap:14px}.links a{font-size:14px}
+.device{width:100%;max-width:500px;margin:auto;box-shadow:4px 6px 0 #a2d6b8}.grid,.steps{grid-template-columns:1fr;gap:19px}
+.scan{padding:23px;gap:18px}.scan img{width:139px;height:139px}.block{padding:23px}
+.body{padding-top:26px}section{padding:32px 0}.top{margin:20px 0}
+}
+@media(max-width:540px){
+.wrap{padding:0 17px}.device{padding:17px 15px;border-radius:20px}.output{padding:15px 13px}.question{font-size:14px;margin:14px 0 12px auto;padding:10px}
+.score{font-size:36px}.output .stats{font-size:17px}.output .line,.device>.line{font-size:12px}.rolls{height:64px;gap:3px}
+.actions{gap:8px}.btn{font-size:15px;padding:10px 14px}.scan{flex-direction:column;text-align:center}.scan h2{font-size:23px}.scan img{width:180px;height:180px}
+th,td{padding:9px 5px;font-size:13px}td:first-child{min-width:56px}.nums{grid-template-columns:repeat(4,1fr)}
+footer{gap:7px}nav .links{gap:11px}.links a{font-size:13px}.logo{font-size:19px}.body h2{font-size:23px}.body p{font-size:16px}
+}
+
+.source{margin-top:21px}.block:nth-child(3){background:#fcf0c7}.block:nth-child(4){background:#e1ebfc}
+.race{margin:22px 0 32px;padding:25px 26px;background:var(--deep);color:white;border-radius:23px}
+.race select,.quick button,.copyQ{font:inherit;border-radius:9px;border:1px solid #87b3a4;background:white;color:var(--deep);padding:5px 12px;font-size:15px;cursor:pointer}
+.race select:focus-visible,.race input:focus-visible{outline:3px solid var(--lemon);outline-offset:3px}
+.pts{margin-top:18px;color:var(--mint)}.pts output{color:var(--lemon);font-weight:bold}
+.race input{display:block;width:100%;margin:4px 0 12px;accent-color:var(--lemon);height:26px;cursor:pointer}
+.quick{display:flex;gap:8px}.quick button{flex:1;background:transparent;color:white;padding:6px 0}.quick button[aria-pressed=true]{background:var(--lemon);border-color:transparent;color:var(--deep);font-weight:bold}
+.raceResult{background:var(--page);border-radius:14px;padding:20px;color:var(--fg);margin-top:20px;font-size:15px}
+.raceResult b{font:700 23px/1.2 Arial}.track{height:12px;border-radius:10px;background:#e2e9e2;margin:7px 0 16px}.track i{display:block;height:100%;background:#188661;border-radius:inherit}#pace{background:#d87939}#outcome{font-weight:700;padding-top:12px;border-top:1px solid var(--line)}
+.example{padding-top:28px}.example h3{font-size:19px}.sample{padding:16px;background:#e1f4e9;display:flex;gap:15px;align-items:flex-start;justify-content:space-between;margin:10px 0;border-radius:12px}.body .sample p{color:var(--fg);font-weight:600}.copyQ{flex:none;color:white;background:var(--leaf);border-color:transparent;font-size:14px}
+#copyStatus{font-size:14px;margin-top:12px}.body td{overflow-wrap:anywhere}
+@media(max-width:690px){nav{align-items:flex-start;flex-direction:column;padding:14px 0 0;gap:7px}nav .links{width:100%;justify-content:space-between;gap:4px}.links a{padding:6px 0 9px;font-size:clamp(12px,3.2vw,14px)}.race{padding:17px 14px;font-size:14px}.raceResult{padding:14px 13px;font-size:14px}.race select,.quick button{font-size:14px}.quick{gap:5px}.sample{flex-direction:column;gap:10px}.sample button{align-self:flex-end}}
+</style></head><body><div class="wrap">
+<nav aria-label="宝可AI 导航"><a class="logo" href="/baokeai.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12" fill="#10372e"/><path d="M9 27V19h5v8zm8 0V14h5v13zm8 0V9h5v18z" fill="#c2f4d6"/><circle cx="11.5" cy="13" r="3" fill="#ffdb72"/></svg>宝可AI</a>
+<div class="links"><a href="/baokeai.html">使用指南</a><a href="/baokeai-damage.html">伤害计算</a><a href="/baokeai-endgame.html">残局挑战</a><a href="/baokeai-speed.html">速度比较</a><a href="/baokeai-questions.html" aria-current="page">中文提问</a></div></nav>
+<main><article class="body"><header><div class="stamp">宝可AI　/　微信小程序使用技巧</div>
+<h1>「命玉地龙」能直接问吗？</h1><p class="lead">能。微信搜索「宝可AI」，选小程序。在首页选择对战规则，把「命玉地龙地震能秒满血班基拉斯吗？」直接输入。中文提问不用逐项填表，算完记得核对默认配置。</p></header>
+<section><h2>从一句话到下一回合</h2><p>前四条可以在同一场对局里连续问。复制后回到宝可AI，点「提问」，按提示登录并使用积分。下方是指定条件下的核对要点，实际回答的表述可能不同。</p>
+<div class="example"><h3>01　先试一句外号</h3><div class="sample"><p>命玉地龙地震能秒满血班基拉斯吗？</p><button type="button" class="copyQ" aria-label="复制第1条问题">复制</button></div><p>地龙是烈咬陆鲨，命玉是生命宝珠。查看伤害卡上的双方名称，确认攻守方向。</p></div><div class="example"><h3>02　补全对手的防御</h3><div class="sample"><p>开朗烈咬陆鲨攻击加 32 点，带生命宝珠，用地震打固执班基拉斯。对面带突击背心，HP 加 32 点，防御加 1 点，满血。能一击击倒吗？</p><button type="button" class="copyQ" aria-label="复制第2条问题">复制</button></div><p>本例选冠军规则 50 级单打。对手有 207 HP，伤害是 205 至 244。点「核对」确认加点和道具。</p></div><div class="example"><h3>03　只改攻击方道具</h3><div class="sample"><p>其他条件不变，烈咬陆鲨带讲究头带和生命宝珠，地震最低伤害分别是多少？</p><button type="button" class="copyQ" aria-label="复制第3条问题">复制</button></div><p>在上条结果后追问，或者点「换道具对比」。本例头带最低 236，命玉最低 205。</p></div><div class="example"><h3>04　接着问下一回合</h3><div class="sample"><p>如果我选讲究头带用地震击倒对手，下回合对方派出飞行系，我还能留场换招吗？</p><button type="button" class="copyQ" aria-label="复制第4条问题">复制</button></div><p>先在对比卡选讲究头带。一般情况下留场会锁招，飞行系通常免疫地面招式。需要结合对手特性、场地和后排决定是否换人。</p></div><div class="example"><h3>05　换一局，比先手</h3><div class="sample"><p>开朗多龙巴鲁托，速度 32 点，不带道具。固执大狃拉带讲究围巾，速度加 3 点。都是普通优先度，谁先手？</p><button type="button" class="copyQ" aria-label="复制第5条问题">复制</button></div><p>这是一道新问题。无额外速度修正时，213 对 214，大狃拉先手。把 3 改成 2 就会同速。</p></div><div id="copyStatus" aria-live="polite"></div></section>
+<section><h2>听懂外号，为什么结果还会不同？</h2>
+<p>「命玉地龙」只交代了道具和宝可梦，没说攻击方的性格、双方加点、墙和场地。如果你和群友算出的伤害不同，先确认是相同版本、等级、单打或双打，再看剩余 HP 和能力等级。</p>
+<p>以同一发地震为例，满血 207 HP 时最低一档差 2 点。若只剩 205 HP，16 档都够。不能把这个数字套用到每一只班基拉斯。</p>
+<p><a href="/baokeai-damage.html">查看双方完整配置和 16 档伤害</a>　<a href="/baokeai-speed.html">实测 2 点和 3 点的区别</a></p></section>
+<section><h2>只想先试一试？</h2><p>打开微信小程序「宝可AI」，没登录也可以先玩「伤害猜题」。网页上的算例可以直接查看，无需小程序积分。宝可AI 由上海若歌智能科技有限公司开发。</p></section></article>
+<script>
+document.querySelectorAll('.copyQ').forEach(function(button){
+  button.addEventListener('click',async function(){
+    const text=button.previousElementSibling;
+    try{
+      await navigator.clipboard.writeText(text.textContent);
+      button.textContent='已复制';document.getElementById('copyStatus').textContent='已复制，可粘贴到宝可AI 的提问框。';
+      setTimeout(function(){button.textContent='复制'},2200);
+    }catch(e){
+      const range=document.createRange();range.selectNodeContents(text);
+      const s=window.getSelection();s.removeAllRanges();s.addRange(range);
+      button.textContent='请手动复制';document.getElementById('copyStatus').textContent='已选中问题，请手动复制。';
+    }
+  });
+});
+</script>
+<div class="top"><a href="/baokeai.html">← 使用指南</a><a href="/baokeai-damage.html">伤害计算 →</a></div>
+<section class="scan" id="scan"><div><h2>微信搜「宝可AI」</h2><p>选择「小程序」，或用微信扫一扫打开。<br>也可以先试试首页的「伤害猜题」。</p><a class="btn" href="https://wxmpurl.cn/a20RRn156zu">打开微信小程序 ↗</a></div><img width="600" height="600" alt="微信扫一扫打开宝可AI 小程序" src="/assets/baokeai-questions.jpg"></section>
+</main><footer><span><a href="/">若歌智能</a>　上海若歌智能科技有限公司<br>独立玩家工具，与宝可梦官方无隶属关系。</span><span>最近核对　<time datetime="2026-12-30">2026-12-30</time></span></footer>
+</div></body></html>
